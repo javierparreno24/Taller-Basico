@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi sitio con bootstrap</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+          rel="stylesheet" 
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" 
+          crossorigin="anonymous">
+</head>
+<body>
+
+    <div class="container my-5">
+        <h1 class="mb-4" id="producto">Detalle del Producto</h1>
+
+        <div class="card" style="width: 18rem;">
+            
+            <img id="miImagen" class="card-img-top" alt="imagen">
+            
+            <div class="card-body">
+                
+                <h5 id="descripcion"></h5>
+                <h6 class="card-title" id="nombreProductoi"></h6>
+                <p class="card-text"></p>
+                <ul class="list-group list-group-flush mb-3">
+                    <li class="list-group-item">
+                        <strong>Precio:</strong> <span class="text-success fw-bold"></span>
+                    </li>
+                    <li class="list-group-item">
+                        <strong>Stock:</strong> 
+                    </li>
+                </ul>
+
+                <a href="#" class="btn btn-primary">Añadir al Carrito</a>
+            </div>
+        </div>
+        </div>
+        <script>
+            let parrafo2=document.getElementById("producto"); 
+        </script>
+</body>
+</html>
+
+
+    <script>
+        let precio=document.getElementById("nombreProductoi"); precio.innerText="Cuaderno";
+        let parrafos= document.getElementsByClassName("Importante");
+        console.log(parrafos);
+        for(let jj=0; jj<parrafos.length; j++){
+                console.log(parrafos[jj]);
+                parrafos[jj].style.color="red";
+        }
+        let miImagen=document.getElementById("miImagen");
+    </script>
+    
+
+<script>
+    let producto={
+        nombre:"cuaderno",
+        precio: 3.5,
+        descripcion: "es un cuaderno", 
+        miImagen: "https://m.media-amazon.com/images/I/71bcaObUThL.jpg"
+    }
+
+</script>
